@@ -3,3 +3,57 @@
 
 /* Customer self-service booking experience */
 .auth-card{align-content:center}.auth-switch{display:grid;grid-template-columns:1fr 1fr;background:#f2f5fa;padding:4px;border-radius:10px;margin-top:8px}.auth-switch button{border:0;background:transparent;color:#7b8799;padding:10px;border-radius:8px;font-size:11px;font-weight:700}.auth-switch button.selected{background:#fff;color:#345bc7;box-shadow:0 2px 8px #17243a12}.auth-submit{width:100%;min-height:44px}.login-perks{display:grid;gap:12px;margin-top:24px;color:#d0ddf2;font-size:12px}.login-perks span{display:flex;gap:9px;align-items:center}.login-perks span:first-letter{color:#7fe0bd}.success-note{padding:13px 16px;background:#eaf8f2;border:1px solid #d1efdf;color:#217d60;border-radius:10px;font-size:12px;margin-bottom:18px;line-height:1.6}.catalog-section{margin-bottom:20px}.catalog-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin:0 0 13px}.catalog-heading small{font-size:9px;font-weight:800;letter-spacing:1.5px;color:#8292ae}.catalog-heading h2{font:800 20px Manrope;color:#20314b;margin:6px 0}.catalog-heading p{font-size:11px;color:#8995a8;margin:0}.catalog-count{background:#eaf8f2;color:#218d6b;border-radius:30px;padding:7px 11px;font-size:10px;font-weight:800;white-space:nowrap}.vehicle-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.vehicle-card{display:grid;grid-template-columns:90px 1fr;background:#fff;border:1px solid #e8edf4;border-radius:13px;overflow:hidden;box-shadow:var(--shadow);min-width:0}.vehicle-art{background:linear-gradient(145deg,#eaf0ff,#f3f6ff);display:grid;place-items:center;color:#5274d7;position:relative}.vehicle-art span{position:absolute;bottom:9px;font-size:7px;font-weight:900;letter-spacing:.8px;color:#208b68}.vehicle-info{padding:14px;min-width:0}.vehicle-info>small{font-size:9px;color:#8090aa;font-weight:800;text-transform:uppercase;letter-spacing:.7px}.vehicle-info h3{font:800 13px Manrope;margin:5px 0;color:#26364f}.vehicle-info p{font-size:10px;color:#8793a6;margin:0 0 12px}.vehicle-info .secondary{font-size:9px;padding:8px 10px}.catalog-empty{display:grid;justify-items:center;gap:8px;background:#fff;border:1px dashed #d9e1ed;border-radius:13px;padding:26px;text-align:center;color:#8492a8}.catalog-empty svg{color:#5d7bdb}.catalog-empty b{font-size:12px;color:#43536d}.catalog-empty span{font-size:10px;max-width:440px;line-height:1.6}.booking-intro{font-size:11px;color:#7e8ba0;line-height:1.6;margin:0}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-hint{font-size:9px;color:#8995a8;line-height:1.6}.form .primary{width:100%;padding:13px}@media(max-width:1100px){.vehicle-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.vehicle-cards{grid-template-columns:1fr}.catalog-heading{align-items:flex-start;flex-direction:column}.form-row{grid-template-columns:1fr}.vehicle-card{grid-template-columns:82px 1fr}.auth-card{padding-top:22px!important;padding-bottom:22px!important}}
+
+/* Responsive modal scrolling fix */
+.backdrop {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+}
+
+.modal {
+    max-height: calc(100vh - 40px);
+    max-height: calc(100dvh - 40px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile modal layout */
+@media (max-width: 700px) {
+    .backdrop {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .modal {
+        width: 100%;
+        max-width: 100%;
+        max-height: calc(100vh - 20px);
+        max-height: calc(100dvh - 20px);
+        padding: 18px;
+        margin: auto 0;
+        overflow-y: auto;
+        border-radius: 14px;
+    }
+
+    .modalhead {
+        position: sticky;
+        top: -18px;
+        z-index: 5;
+        background: white;
+        padding: 4px 0 12px;
+    }
+
+    .modal .form {
+        gap: 12px;
+    }
+
+    .modal .form input,
+    .modal .form select {
+        width: 100%;
+        min-height: 44px;
+    }
+}
